@@ -1,0 +1,13 @@
+# build artifacts
+build/
+gen/
+classes/
+classes.jar
+dex/
+compiled.zip
+*.apk
+*.apk.idsig
+*.idsig
+
+# signing key (rigenerabile, vedi README)
+*.keystore
